@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Library Management System - Live Run</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f3f5f9;--fg:#1f2a3c;--card:#fff;--accent:#1f3a5f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141b26;--fg:#e6ebf3;--card:#1d2735;--accent:#8fb3e8}}
+:root[data-theme="dark"]{--bg:#141b26;--fg:#e6ebf3;--card:#1d2735;--accent:#8fb3e8}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:16px 12px 28px}
+h1{font-size:1.25rem;color:var(--accent);margin:6px 0 2px}p.sub{margin:0 0 12px;font-size:.9rem;opacity:.8}
+.win{background:#fff;border:1px solid #6e6e6e;box-shadow:0 4px 14px rgba(0,0,0,.25);color:#000}
+.tb{display:flex;align-items:center;gap:8px;padding:5px 8px;font:12px Arial,sans-serif;border-bottom:1px solid #e3e3e3}
+.ic{width:14px;height:14px;background:linear-gradient(90deg,#3776ab 50%,#ffd43b 50%)}.tb .btn{margin-left:auto;letter-spacing:14px}
+.mb{padding:3px 8px;font:12px Arial,sans-serif;border-bottom:1px solid #d0d0d0;white-space:nowrap;overflow:hidden}.mb span{margin-right:12px}
+#scr{height:min(68vh,560px);overflow:auto;padding:6px 8px;background:#fff}
+pre{margin:0;font:bold clamp(8px,2.3vw,13px)/1.35 "Liberation Mono","Courier New",monospace;white-space:pre;color:#0000ff}
+.k{color:#000}.p{color:#770000}
+.bar{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+button{font:inherit;padding:8px 14px;border-radius:8px;border:1px solid var(--accent);background:var(--card);color:var(--accent);cursor:pointer}
+button.pri{background:var(--accent);color:var(--bg)}
+</style></head><body><main>
+<h1>Library Management System</h1>
+<p class="sub">Class XII Computer Science project &ndash; live run of the Python program in IDLE</p>
+<div class="win"><div class="tb"><span class="ic"></span><span>IDLE Shell 3.12.4</span><span class="btn">&minus;&#9744;&times;</span></div>
+<div class="mb"><span>File</span><span>Edit</span><span>Shell</span><span>Debug</span><span>Options</span><span>Window</span><span>Help</span></div>
+<div id="scr"><pre id="out"></pre></div></div>
+<div class="bar"><button class="pri" id="rp">&#8635; Replay</button><button id="sp">Speed: Normal</button><button id="sk">Skip to end</button></div>
+</main>
+<script>
+const SCRIPT = "Python 3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)] on win32\nType \"help\", \"copyright\", \"credits\" or \"license()\" for more information.\n>>> \n= RESTART: C:\\Users\\Student\\Desktop\\library.py\n======================================================================\n                             ADMIN LOGIN                              \n======================================================================\nEnter password : \u0001school123\u0002\n\nLogin successful. Welcome, Librarian!\n\n======================================================================\n                   SCHOOL LIBRARY MANAGEMENT SYSTEM                   \n======================================================================\n 1. Book Management\n 2. Member Management\n 3. Issue / Return Books\n 4. Reports and Backup\n 5. Exit\nEnter your choice (1-5) : \u00011\u0002\n\nEnter your choice (1-8) : \u00011\u0002\n\n======================================================================\n                             ADD NEW BOOK                             \n======================================================================\nEnter Book ID        : \u0001B101\u0002\nEnter Title          : \u0001Wings of Fire\u0002\nEnter Author         : \u0001A.P.J. Abdul Kalam\u0002\nEnter Subject        : \u0001Biography\u0002\nEnter Price (Rs.)    : \u0001250\u0002\nNumber of copies     : \u00013\u0002\n\nBook added successfully.\n\nEnter your choice (1-8) : \u00012\u0002\n\n======================================================================\n                          LIST OF ALL BOOKS                           \n======================================================================\n\nID     TITLE                    AUTHOR           SUBJECT    PRICE  QTY\n----------------------------------------------------------------------\nB101   Wings of Fire            A.P.J. Abdul Kal Biography    250    3\nB102   Malgudi Days             R.K. Narayan     Fiction      180    2\nB103   Python Programming       Sumita Arora     Computer     420    4\n----------------------------------------------------------------------\nTotal titles : 3\n\nEnter your choice (1-7) : \u00011\u0002\n\n======================================================================\n                              ISSUE BOOK                              \n======================================================================\nEnter Member ID : \u0001M01\u0002\nEnter Book ID   : \u0001B101\u0002\n\nBook 'Wings of Fire' issued to Rahul Sharma.\nIssue date : 18-12-2026\nDue date   : 01-01-2027\n\nEnter your choice (1-7) : \u00014\u0002\n\n======================================================================\n                        BOOKS CURRENTLY ISSUED                        \n======================================================================\nBOOK   MEMBER               ISSUED ON    DUE DATE     STATUS    \n----------------------------------------------------------------------\nB101   Rahul Sharma         18-12-2026   01-01-2027   On time   \nB103   Rahul Sharma         18-12-2026   01-01-2027   On time   \nB101   Priya Verma          18-12-2026   01-01-2027   On time   \n----------------------------------------------------------------------\nTotal issued : 3\n\nEnter your choice (1-7) : \u00012\u0002\n\n======================================================================\n                             RETURN BOOK                              \n======================================================================\nEnter Member ID : \u0001M01\u0002\nEnter Book ID   : \u0001B101\u0002\n\nBook returned successfully.\nDays kept    : 28\nLate by      : 14 day(s)\nFine to pay  : Rs. 28\n\nEnter your choice (1-3) : \u00011\u0002\n\n======================================================================\n                          LIBRARY STATISTICS                          \n======================================================================\nTotal book titles          : 3\nCopies available on shelf  : 7\nCopies currently issued    : 2\nRegistered members         : 2\nBooks returned so far      : 1\nTotal fine collected       : Rs. 28\nValue of books on shelf    : Rs. 2120\nMost popular book          : Wings of Fire (2 times)\n";
+const out = document.getElementById("out"), scr = document.getElementById("scr");
+let run = 0, fast = false, skip = false;
+const wait = ms => new Promise(r => setTimeout(r, skip ? 0 : ms * (fast ? 0.3 : 1)));
+function span(cls){ const s = document.createElement("span"); if (cls) s.className = cls; out.appendChild(s); return s; }
+async function play(){
+  const id = ++run; skip = false; out.textContent = "";
+  let cur = span(""), typing = false, lineBuf = "";
+  for (let i = 0; i < SCRIPT.length; i++){
+    if (id !== run) return;
+    const ch = SCRIPT[i];
+    if (ch === "\x01"){ typing = true; cur = span("k"); await wait(450); continue; }
+    if (ch === "\x02"){ typing = false; cur = span(""); await wait(350); continue; }
+    if (ch === ">" && SCRIPT.startsWith(">>> ", i)){ span("p").textContent = ">>> "; i += 3; cur = span(""); continue; }
+    cur.textContent += ch;
+    if (typing) await wait(75);
+    else if (ch === "\n"){ scr.scrollTop = scr.scrollHeight; await wait(28); }
+  }
+  scr.scrollTop = scr.scrollHeight;
+}
+document.getElementById("rp").onclick = play;
+document.getElementById("sp").onclick = e => { fast = !fast; e.target.textContent = "Speed: " + (fast ? "Fast" : "Normal"); };
+document.getElementById("sk").onclick = () => { skip = true; };
+play();
+</script></body></html>
